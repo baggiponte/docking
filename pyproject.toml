@@ -10,3 +10,16 @@ dependencies = [
 
 [project.scripts]
 docking = "docking.cli:main"
+
+[tool.ruff.lint]
+extend-select = [
+    "ASYNC",
+    "INP",
+    "PT", # pytest
+    "RET",
+    "PTH",
+    "I",
+    "UP",
+    "FURB",
+    "RUF",
+]
